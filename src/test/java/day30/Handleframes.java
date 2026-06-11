@@ -38,7 +38,7 @@ public class Handleframes {
 	 
 	 driver.findElement(By.xpath("//input[@name='mytext3']")).sendKeys("Java");
 	 
-	 //inner iframe - part of frame 3
+	 //inner iframe - part of frame 3     
 	 
 	 
 	}
